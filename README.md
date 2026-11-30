@@ -54,8 +54,3 @@ This is an educational project using a small illustrative dataset. The results a
 
 LLM-generated outputs should be validated and evaluated before being used for business decisions.
 
-## Author
-
-Zohreh Karimi
-
-Data Analyst | Business Intelligence Analyst
