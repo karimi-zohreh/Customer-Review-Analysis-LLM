@@ -46,8 +46,6 @@ The project uses eight illustrative customer reviews created for educational pur
 
 The API key is entered securely at runtime using Python's `getpass` module.
 
-Never publish your API key in a notebook, GitHub repository, or public code sample.
-
 ## Important Notes
 
 This is an educational project using a small illustrative dataset. The results are not intended to represent a real customer population or a production-ready system.
